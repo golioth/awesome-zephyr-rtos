@@ -193,6 +193,7 @@ Note: the official SDK includes several compilers.
 - [libjaylink](https://github.com/zephyrproject-rtos/libjaylink) - libjaylink is a shared library written in C to access SEGGER J-Link and compatible devices.
 - [jlink-zephyr](https://github.com/zephyrproject-rtos/jlink-zephyr) - Zephyr RTOS plugin for JlinkGDBserver.
 - Twister
+- [agentic-hil](https://github.com/agentic-hil/agentic-hil) - MCP server that lets a coding agent flash a board, reset it and check its console output against a test plan.
 
 ### Simulation
 
